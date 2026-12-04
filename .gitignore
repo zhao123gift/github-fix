@@ -1,0 +1,13 @@
+# 缓存/临时产物
+_cache/
+.mirror-cache.txt
+*.zip
+*.bak
+
+# 备份文件
+*.bak-*
+
+# 编辑器/系统
+.vscode/
+Thumbs.db
+desktop.ini
